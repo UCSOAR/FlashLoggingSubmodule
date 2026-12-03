@@ -27,15 +27,18 @@ public:
     uint8_t getCursorSectorIndex() const;
     bool advanceCursor();
 
+    // Integrity fields: FlashCursorStore computes and validates these
+    uint32_t getChecksum() const;
+    void setChecksum(uint32_t value);
+    uint32_t getMagic() const;
+    void setMagic(uint32_t value);
+
 private:
-    static
-
-
     uint16_t flashSectorAddress = 0; // VALID: [0, SECTORS_IN_USE]
     uint8_t flashSectorIndex = 0;    // VALID: [0, INDEXES_IN_USE]
     uint32_t checksum = 0;
     uint32_t magic = MAGIC;
-    uint32_t reserve
+    uint32_t reserve = 0;
 };
 
 #endif

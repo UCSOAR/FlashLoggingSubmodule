@@ -18,6 +18,26 @@ uint8_t FlashCursor::getCursorSectorIndex() const
     return flashSectorIndex;
 }
 
+uint32_t FlashCursor::getChecksum() const
+{
+    return checksum;
+}
+
+void FlashCursor::setChecksum(uint32_t value)
+{
+    checksum = value;
+}
+
+uint32_t FlashCursor::getMagic() const
+{
+    return magic;
+}
+
+void FlashCursor::setMagic(uint32_t value)
+{
+    magic = value;
+}
+
 bool FlashCursor::advanceCursor()
 {
     if (flashSectorAddress == SECTORS_IN_USE && flashSectorIndex == INDEXES_IN_USE)
