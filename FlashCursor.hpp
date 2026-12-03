@@ -10,6 +10,7 @@
 
 #include <cstdint>
 #include "CubeDefines.hpp"
+#include "LogConsts.hpp"
 
 class FlashCursor
 {
@@ -27,8 +28,14 @@ public:
     bool advanceCursor();
 
 private:
+    static
+
+
     uint16_t flashSectorAddress = 0; // VALID: [0, SECTORS_IN_USE]
     uint8_t flashSectorIndex = 0;    // VALID: [0, INDEXES_IN_USE]
+    uint32_t checksum = 0;
+    uint32_t magic = MAGIC;
+    uint32_t reserve
 };
 
 #endif

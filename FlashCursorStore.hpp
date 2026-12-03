@@ -27,6 +27,8 @@
 #include "FlashCursor.hpp"
 #include "LogConsts.hpp"
 
+
+
 class FlashCursorStore {
 public:
     //-------What the other classes are allowed to call

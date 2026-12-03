@@ -1,8 +1,8 @@
 /*
  * LogReader.cpp
  *
- *  Created on: Oct 24, 2026
- *      Author: josh wall
+ *  Created on: Nov 18, 2026
+ *      Author: Jacob Hailemariam
  */
 
 
